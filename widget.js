@@ -1,5 +1,5 @@
 (()=>{
-const me=document.currentScript?.src||"https://shaunazamarripa-svg.github.io/ai-experiments/widget.js",B=me.slice(0,me.lastIndexOf("/")+1),host=document.getElementById("sz-experiments");if(!host||host.dataset.on)return;host.dataset.on=1;
+const me=document.currentScript?.src||"https://shaunazamarripa-svg.github.io/ai-experiments/widget.js",B=me.slice(0,me.lastIndexOf("/")+1),host=document.getElementById("sz-experiments");if(!host||host.dataset.on)return;host.dataset.on=1;for(let n=host.parentElement;n&&n.closest(".dmRespRow");n=n.parentElement){if(!/dmRespRow|dmRespCol|dmCustomHtml/.test(n.className)||n.id=="dm_content")continue;for(const k of ["padding","margin"])n.style.setProperty(k,"0","important");n.style.setProperty("max-width","none","important")}
 const f=document.createElement("link");f.rel="stylesheet";f.href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;1,8..60,600&display=swap";document.head.append(f);
 const CSS=`*{box-sizing:border-box}
 :host{all:initial;display:block}.r{--ink:#17171f;--ink2:#24242f;--paper:#fbf9f5;--line:#e2ddd4;--mu:#62605c;--red:#bf2638;--coral:#ff6a61;--serif:'Source Serif 4',Georgia,serif;background:var(--paper);color:var(--ink);font:17px/1.55 'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
