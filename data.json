@@ -1,0 +1,156 @@
+{
+ "updated": "2026-12-25",
+ "projects": [
+  {
+   "name": "A children's book studio",
+   "status": "Running",
+   "question": "Can one person run a children's book studio with AI, and make it pay?",
+   "plan": [
+    "Publish paperbacks made with AI help, and check every page before it goes on sale.",
+    "Find readers with free social posts and one small ad test.",
+    "Sell digital copies and activity packs directly."
+   ],
+   "done": [
+    "Three paperbacks are on sale, and a fourth is in review.",
+    "The first ad test is running.",
+    "The digital checkout passed its test orders."
+   ],
+   "next": "Finish the ad test and share the result here. Then open direct sales.",
+   "pivots": [
+    "The early videos were slow and had too much talking. The next ones are short, funny stories that work with the sound off.",
+    "The coloring videos showed one small part of a page. Now they'll show the whole page being finished."
+   ],
+   "earned": 0,
+   "checked": "2026-12-24",
+   "note": "No book sales recorded yet",
+   "tests": [
+    {
+     "id": "book-ads",
+     "name": "A small ad test for the first two books",
+     "status": "Running",
+     "type": "Paid ads",
+     "question": "Can a small ad budget sell the books at a profit?",
+     "plan": "One small test with a fixed limit and an end date.",
+     "result": null,
+     "next": "Share what happened and whether it worked."
+    },
+    {
+     "id": "comedy-videos",
+     "name": "Short comedy videos",
+     "status": "Planned",
+     "type": "Content",
+     "question": "Do short, funny stories get more views than slower, talking videos?",
+     "plan": "Make three short stories that are funny with the sound off.",
+     "result": null,
+     "next": "Make the first three, then compare the views."
+    },
+    {
+     "id": "coloring-videos",
+     "name": "Full-page coloring videos",
+     "status": "Planned",
+     "type": "Content",
+     "question": "Do people watch longer when the whole page gets finished?",
+     "plan": "Show a full page going from blank to done.",
+     "result": null,
+     "next": "Make the first one and compare it with the older clips."
+    },
+    {
+     "id": "direct-sales",
+     "name": "Selling digital copies directly",
+     "status": "Planned",
+     "type": "Product",
+     "question": "Will people buy digital copies straight from the studio?",
+     "plan": "Offer a digital book, an activity pack, and both together.",
+     "result": null,
+     "next": "Open the checkout."
+    },
+    {
+     "id": "posting-times",
+     "name": "Better posting times",
+     "status": "Planned",
+     "type": "Timing",
+     "question": "Does posting at set times get more views?",
+     "plan": "Post at the same times for a few weeks, then compare with older posts.",
+     "result": null,
+     "next": "Start with the first posts of January."
+    }
+   ],
+   "id": "books",
+   "nav": "Book studio",
+   "about": "Children's books made with AI help."
+  },
+  {
+   "name": "A digital product store",
+   "status": "Running",
+   "question": "Will people I've never met buy what I've learned about AI?",
+   "plan": [
+    "Open with five digital guides and courses.",
+    "See which one sells first, and to whom.",
+    "Turn what each experiment teaches into the next product."
+   ],
+   "done": [
+    "The store and checkout are built.",
+    "A test order went through from start to finish.",
+    "The first of five products is on sale."
+   ],
+   "next": "Put the other four products on sale.",
+   "pivots": [],
+   "earned": 0,
+   "checked": "2026-12-25",
+   "note": "No sales recorded yet",
+   "tests": [
+    {
+     "id": "store-launch",
+     "name": "Launch with five digital products",
+     "status": "Planned",
+     "type": "Product",
+     "question": "Will my followers buy a digital product?",
+     "plan": "Put five guides and courses on sale.",
+     "result": null,
+     "next": "Put the other four on sale."
+    }
+   ],
+   "id": "store",
+   "nav": "Digital store",
+   "about": "AI guides and courses you can download."
+  },
+  {
+   "name": "Scheduling software for a small trade",
+   "status": "Paused",
+   "question": "Can one person build and sell business software with AI?",
+   "plan": [
+    "Build one tool for one kind of business.",
+    "Show it working in a short demo.",
+    "Get the first few owners to try it."
+   ],
+   "done": [
+    "The app and its website are built."
+   ],
+   "next": "Work out what's left before launch.",
+   "pivots": [
+    "I moved this behind the book studio so I can give one launch my full attention."
+   ],
+   "earned": null,
+   "checked": "2026-12-25",
+   "note": "Not launched yet",
+   "tests": [],
+   "id": "software",
+   "nav": "Software",
+   "about": "One simple tool for one kind of business."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-12-25",
+   "text": "The first digital product went on sale."
+  },
+  {
+   "date": "2026-12-25",
+   "text": "I changed the book videos from talking to comedy."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "I checked December book sales. None so far."
+  }
+ ]
+}
