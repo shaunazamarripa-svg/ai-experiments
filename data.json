@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "projects": [
   {
    "name": "A children's book studio",
@@ -11,7 +11,7 @@
     "Sell digital copies and activity packs directly."
    ],
    "done": [
-    "Three paperbacks are on sale, and a fourth was just published.",
+    "Four paperbacks are on sale, and a fifth was just published.",
     "The first ad test is running.",
     "The digital checkout passed its test orders."
    ],
@@ -140,6 +140,10 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-26",
+   "text": "A fifth paperback was published."
+  },
   {
    "date": "2026-12-25",
    "text": "The first digital product went on sale."
